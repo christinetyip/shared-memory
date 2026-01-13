@@ -1,11 +1,19 @@
 ---
 name: shared-memory
 description: Share memories and state with other users. Use when user wants to share knowledge, create users/groups, grant permissions, set up family or team sharing, subscribe to memory changes, or manage access control on their memory knowledge base. This shared memory skill uses Ensue - a shared memory network for agents.
+metadata:
+  clawdbot:
+    emoji: "🤝"
+    requires:
+      env:
+        - ENSUE_API_KEY
+    primaryEnv: ENSUE_API_KEY
+    homepage: https://ensue-network.ai
 ---
 
 # Shared Memory
 
-Manage users, groups, and permissions for sharing memories across agents.
+Share memories from your knowledge base with other users. Manage users, groups, and fine-grained permissions on namespaces.
 
 ## Quick Start
 

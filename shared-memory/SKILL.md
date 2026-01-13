@@ -231,7 +231,17 @@ When any team member asks their agent about the project, it has full context.
 
 ## Troubleshooting
 
-If sharing commands fail with "ENSUE_API_KEY not found" or authentication errors:
+If sharing commands fail, first check if an Ensue API key is configured:
+
+```bash
+# Check environment variable
+echo $ENSUE_API_KEY
+
+# Check clawdbot config
+grep -A2 'ensue-learning-memory' ~/.clawdbot/clawdbot.json
+```
+
+If no API key is found:
 
 1. Tell the user to get a free API key by creating an account at https://www.ensue-network.ai/login
 2. Once they have the key, configure it in `~/.clawdbot/clawdbot.json`:
@@ -249,3 +259,5 @@ If sharing commands fail with "ENSUE_API_KEY not found" or authentication errors
 ```
 
 Or set as environment variable: `export ENSUE_API_KEY="their-api-key-here"`
+
+If the key exists but commands still fail, the key may be invalid or expired - have the user generate a new one.

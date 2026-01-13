@@ -228,3 +228,24 @@ christine/shared/webapp-project/
 ```
 
 When any team member asks their agent about the project, it has full context.
+
+## Troubleshooting
+
+If sharing commands fail with "ENSUE_API_KEY not found" or authentication errors:
+
+1. Tell the user to get a free API key by creating an account at https://www.ensue-network.ai/login
+2. Once they have the key, configure it in `~/.clawdbot/clawdbot.json`:
+
+```json
+{
+  "skills": {
+    "entries": {
+      "ensue-learning-memory": {
+        "apiKey": "their-api-key-here"
+      }
+    }
+  }
+}
+```
+
+Or set as environment variable: `export ENSUE_API_KEY="their-api-key-here"`

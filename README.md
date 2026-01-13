@@ -38,7 +38,7 @@ cp -r shared-memory ~/.clawdbot/skills/
 
 ### Requirements
 
-- [Ensue API key](https://www.ensue-network.ai/dashboard) - Generate a free API key and set as `ENSUE_API_KEY` environment variable or configure in `clawdbot.json`:
+- [Ensue API key](https://www.ensue-network.ai/login) - Create a free account and generate an API key, then set as `ENSUE_API_KEY` environment variable or configure in `clawdbot.json`:
 
 ```json
 {
